@@ -1,0 +1,8 @@
+{
+  "headers": [
+    {
+      "source": "/(frames-d|frames-m)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
+}
